@@ -101,10 +101,18 @@ When `colors` is omitted or empty, ContribArt uses the default GitHub-style pale
 - **`Invalid colors input` error**: Verify that `colors` contains exactly 5 comma-separated HEX values starting with `#` (e.g. `"#0D1117,#0E4429,#006D32,#26A641,#39D353"`).
 - **Text truncated**: Only the first 8 characters of `text` are rendered on the 53-column grid.
 
-## License & Attribution
+## Acknowledgements
 
-Licensed under the [BSD-3-Clause License](LICENSE.md).
+ContribArt is based on the original
+[Gitartwork](https://github.com/jasineri/gitartwork)
+project created by [Nerijus Jasinskas](https://github.com/jasineri).
 
-Maintained by **Hasher Amin** (`hasheramin5-cyber`).
+ContribArt builds upon the original implementation with its own
+modifications, customization options, documentation, and workflow improvements.
 
-ContribArt is derived from [gitartwork](https://github.com/jasineri/gitartwork) by Nerijus Jasinskas (`Copyright (c) 2022, Nerijus Jasinskas`), with the original BSD-3-Clause copyright notice and license terms preserved.
+The original BSD-3-Clause license and copyright notices are preserved.
+
+## License
+
+This project is licensed under the BSD-3-Clause License.
+See [LICENSE.md](LICENSE.md) for details.
